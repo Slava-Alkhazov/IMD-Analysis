@@ -3,14 +3,6 @@ Description
 This project predicts the genre of movies based on their textual descriptions. It uses Natural Language Processing (NLP) and Machine Learning to classify genres. 
 The project demonstrates skills in data processing, text pre-processing, model building, and result visualization.
 
-Features:
-  Load and preprocess data from the IMDB_top_1000.csv file.
-  Train a Logistic Regression model to classify movie genres.
-  Save the trained model and vectorizer for future predictions.
-  Predict the genre of a new movie description.
-  Visualize results:
-    Confusion Matrix.
-    Classification Report.
 
 How to Run
   Clone the repository: git clone https://github.com/Slava-Alkhazov/IMD-Analysis.git
