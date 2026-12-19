@@ -22,6 +22,9 @@ How to Run
   Test predictions: Modify the movie description in main.py to test the model's predictions.
 
 
+Prediction Example
+  Movie Description: "A group of friends embark on a dangerous journey to destroy a powerful artifact."
+  Predicted Genre: Comedy
 
 
 pandas — for data manipulation.
